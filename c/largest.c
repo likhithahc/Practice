@@ -1,21 +1,19 @@
 #include<stdio.h>
 int main() {
-	double a, b;
+	float a, b;
 	printf("Enter the numbers: ");
-	if (scanf("%lf %lf", &a, &b) != 2) {
+	if (scanf("%f %f", &a, &b) != 2) {
 		printf("Please enter 2 numbers\n");
 		return 1;
 	}
-	if(a>=b) {
-		if(a==b) {
-			printf("Both are equal\n");
-		}
-		else {
-			printf("%g is greater than %g\n", a, b);
-		}
+	if(a<b) {
+		printf("%g is smaller than %g\n", a , b);
+	}
+	else if(a>b) {
+		printf("%g is greater than %g\n", a, b);
 	}
 	else {
-		printf("%g is smaller than %g\n", a , b);
+		printf("Both are equal\n");
 	}
 	return 0;
 }
