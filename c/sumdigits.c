@@ -11,6 +11,9 @@ int main(){
         num = num / 10;
     } while( num != 0);
 
+    if(sum < 0){
+        sum = sum * -1;
+    }
     printf("%d\n", sum);
     return 0;
 }
