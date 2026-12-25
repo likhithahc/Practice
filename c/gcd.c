@@ -17,6 +17,13 @@ void gcd(){
         printf("not defined\n");
         return ;
     }
+    
+    if(n1 < 0){
+        n1 = -1 * n1;
+    }
+    if(n2 < 0){
+        n2 = -1 * n2;
+    }
 
     if(n1 == 0 || n2 == 0){
         if(n1 == 0){
