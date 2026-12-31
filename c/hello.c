@@ -1,3 +1,5 @@
+// hello.c - my first C program: prints Hello, World!
+
 #include<stdio.h>
 int main() {
 
